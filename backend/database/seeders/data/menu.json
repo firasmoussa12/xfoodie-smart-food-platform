@@ -1,0 +1,510 @@
+{
+  "categories": [
+    {
+      "slug": "burgers",
+      "label": "Burgers",
+      "emoji": "🍔",
+      "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=80",
+      "position": 0
+    },
+    {
+      "slug": "pizzas",
+      "label": "Pizzas",
+      "emoji": "🍕",
+      "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1000&q=80",
+      "position": 1
+    },
+    {
+      "slug": "bowls",
+      "label": "Bowls",
+      "emoji": "🥗",
+      "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=80",
+      "position": 2
+    },
+    {
+      "slug": "pates",
+      "label": "Pâtes",
+      "emoji": "🍝",
+      "image_url": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=80",
+      "position": 3
+    },
+    {
+      "slug": "desserts",
+      "label": "Desserts",
+      "emoji": "🍰",
+      "image_url": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=1000&q=80",
+      "position": 4
+    },
+    {
+      "slug": "boissons",
+      "label": "Boissons",
+      "emoji": "🥤",
+      "image_url": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&fit=crop&w=900&q=80",
+      "position": 5
+    }
+  ],
+  "extras": {
+    "burgers": [
+      {
+        "code": "cheese",
+        "label": "Fromage en plus",
+        "price": 2000
+      },
+      {
+        "code": "bacon",
+        "label": "Bacon croustillant",
+        "price": 3000
+      },
+      {
+        "code": "egg",
+        "label": "Œuf au plat",
+        "price": 1500
+      }
+    ],
+    "pizzas": [
+      {
+        "code": "mozza",
+        "label": "Mozzarella en plus",
+        "price": 3000
+      },
+      {
+        "code": "ham",
+        "label": "Jambon",
+        "price": 3000
+      },
+      {
+        "code": "olives",
+        "label": "Olives noires",
+        "price": 2000
+      }
+    ],
+    "bowls": [
+      {
+        "code": "avocado",
+        "label": "Avocat en plus",
+        "price": 4000
+      },
+      {
+        "code": "chicken",
+        "label": "Poulet grillé",
+        "price": 4500
+      }
+    ],
+    "pates": [
+      {
+        "code": "parmesan",
+        "label": "Parmesan en plus",
+        "price": 2000
+      },
+      {
+        "code": "chicken",
+        "label": "Poulet grillé",
+        "price": 4500
+      }
+    ],
+    "desserts": [
+      {
+        "code": "icecream",
+        "label": "Boule de glace",
+        "price": 3000
+      },
+      {
+        "code": "whipped",
+        "label": "Chantilly",
+        "price": 1500
+      }
+    ]
+  },
+  "dishes": [
+    {
+      "id": 1,
+      "category": "burgers",
+      "name": "Smash Double Cheese",
+      "description": "Deux steaks smashés, cheddar fondu, pickles, sauce maison.",
+      "price": 17500,
+      "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=80",
+      "rating": 4.9,
+      "prep_time": 20,
+      "emoji": "🍔",
+      "is_popular": true,
+      "ingredients": [
+        "Pain brioché",
+        "2 steaks smashés",
+        "Cheddar fondu",
+        "Pickles",
+        "Oignons",
+        "Sauce maison"
+      ],
+      "removable": [
+        "Pickles",
+        "Oignons",
+        "Sauce maison"
+      ],
+      "allergens": [
+        "Gluten",
+        "Lait",
+        "Œuf",
+        "Moutarde"
+      ]
+    },
+    {
+      "id": 2,
+      "category": "burgers",
+      "name": "Crispy Chicken",
+      "description": "Poulet croustillant, coleslaw, mayo épicée, brioche toastée.",
+      "price": 15500,
+      "image_url": "https://images.unsplash.com/photo-1565299507177-b0ac66763828?auto=format&fit=crop&w=900&q=80",
+      "rating": 4.7,
+      "prep_time": 20,
+      "emoji": "🍔",
+      "is_popular": false,
+      "ingredients": [
+        "Brioche toastée",
+        "Poulet croustillant",
+        "Coleslaw",
+        "Mayo épicée"
+      ],
+      "removable": [
+        "Coleslaw",
+        "Mayo épicée"
+      ],
+      "allergens": [
+        "Gluten",
+        "Lait",
+        "Œuf"
+      ]
+    },
+    {
+      "id": 3,
+      "category": "pizzas",
+      "name": "Margherita Fior di Latte",
+      "description": "Tomate San Marzano, mozzarella, basilic frais, pâte 48h.",
+      "price": 12500,
+      "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1000&q=80",
+      "rating": 4.8,
+      "prep_time": 25,
+      "emoji": "🍕",
+      "is_popular": true,
+      "ingredients": [
+        "Pâte 48h",
+        "Tomate San Marzano",
+        "Mozzarella",
+        "Basilic frais"
+      ],
+      "removable": [
+        "Basilic frais"
+      ],
+      "allergens": [
+        "Gluten",
+        "Lait"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "pizzas",
+      "name": "Pepperoni Honey",
+      "description": "Pepperoni, mozzarella, filet de miel piquant.",
+      "price": 16500,
+      "image_url": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+      "rating": 4.8,
+      "prep_time": 25,
+      "emoji": "🍕",
+      "is_popular": false,
+      "ingredients": [
+        "Pâte 48h",
+        "Pepperoni",
+        "Mozzarella",
+        "Miel piquant"
+      ],
+      "removable": [
+        "Miel piquant"
+      ],
+      "allergens": [
+        "Gluten",
+        "Lait"
+      ]
+    },
+    {
+      "id": 5,
+      "category": "bowls",
+      "name": "Green Power Bowl",
+      "description": "Quinoa, avocat, edamame, concombre, vinaigrette sésame.",
+      "price": 15000,
+      "image_url": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=80",
+      "rating": 4.6,
+      "prep_time": 15,
+      "emoji": "🥗",
+      "is_popular": true,
+      "ingredients": [
+        "Quinoa",
+        "Avocat",
+        "Edamame",
+        "Concombre",
+        "Vinaigrette sésame"
+      ],
+      "removable": [
+        "Edamame",
+        "Concombre",
+        "Vinaigrette sésame"
+      ],
+      "allergens": [
+        "Sésame",
+        "Soja"
+      ]
+    },
+    {
+      "id": 6,
+      "category": "bowls",
+      "name": "Salmon Poke",
+      "description": "Saumon mariné, riz vinaigré, mangue, radis, sauce ponzu.",
+      "price": 22000,
+      "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80",
+      "rating": 4.9,
+      "prep_time": 15,
+      "emoji": "🥗",
+      "is_popular": false,
+      "ingredients": [
+        "Saumon mariné",
+        "Riz vinaigré",
+        "Mangue",
+        "Radis",
+        "Sauce ponzu"
+      ],
+      "removable": [
+        "Mangue",
+        "Radis",
+        "Sauce ponzu"
+      ],
+      "allergens": [
+        "Poisson",
+        "Soja",
+        "Sésame"
+      ]
+    },
+    {
+      "id": 7,
+      "category": "pates",
+      "name": "Tagliatelle Pesto",
+      "description": "Pâtes fraîches, pesto basilic, pignons, parmesan.",
+      "price": 14500,
+      "image_url": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=80",
+      "rating": 4.5,
+      "prep_time": 20,
+      "emoji": "🍝",
+      "is_popular": false,
+      "ingredients": [
+        "Pâtes fraîches",
+        "Pesto basilic",
+        "Pignons",
+        "Parmesan"
+      ],
+      "removable": [
+        "Pignons",
+        "Parmesan"
+      ],
+      "allergens": [
+        "Gluten",
+        "Œuf",
+        "Lait",
+        "Fruits à coque"
+      ]
+    },
+    {
+      "id": 8,
+      "category": "pates",
+      "name": "Carbonara Cremosa",
+      "description": "Guanciale croustillant, jaune d’œuf, pecorino, poivre noir.",
+      "price": 16000,
+      "image_url": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=900&q=80",
+      "rating": 4.8,
+      "prep_time": 20,
+      "emoji": "🍝",
+      "is_popular": true,
+      "ingredients": [
+        "Pâtes fraîches",
+        "Guanciale",
+        "Jaune d’œuf",
+        "Pecorino",
+        "Poivre noir"
+      ],
+      "removable": [
+        "Poivre noir"
+      ],
+      "allergens": [
+        "Gluten",
+        "Œuf",
+        "Lait"
+      ]
+    },
+    {
+      "id": 9,
+      "category": "desserts",
+      "name": "Fondant Chocolat",
+      "description": "Cœur coulant, éclats de noisette, glace vanille.",
+      "price": 8500,
+      "image_url": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=1000&q=80",
+      "rating": 4.9,
+      "prep_time": 10,
+      "emoji": "🍰",
+      "is_popular": false,
+      "ingredients": [
+        "Chocolat noir",
+        "Éclats de noisette",
+        "Glace vanille"
+      ],
+      "removable": [
+        "Éclats de noisette"
+      ],
+      "allergens": [
+        "Gluten",
+        "Lait",
+        "Œuf",
+        "Fruits à coque"
+      ]
+    },
+    {
+      "id": 10,
+      "category": "desserts",
+      "name": "Donuts Glacés",
+      "description": "Trois donuts moelleux, glaçages du jour.",
+      "price": 7500,
+      "image_url": "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=900&q=80",
+      "rating": 4.6,
+      "prep_time": 10,
+      "emoji": "🍩",
+      "is_popular": false,
+      "ingredients": [
+        "Pâte moelleuse",
+        "Glaçages du jour"
+      ],
+      "removable": [],
+      "allergens": [
+        "Gluten",
+        "Lait",
+        "Œuf"
+      ]
+    },
+    {
+      "id": 11,
+      "category": "desserts",
+      "name": "Pancakes Stack",
+      "description": "Pile de pancakes, sirop d’érable, fruits rouges.",
+      "price": 9500,
+      "image_url": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=900&q=80",
+      "rating": 4.7,
+      "prep_time": 12,
+      "emoji": "🥞",
+      "is_popular": false,
+      "ingredients": [
+        "Pancakes",
+        "Sirop d’érable",
+        "Fruits rouges"
+      ],
+      "removable": [
+        "Fruits rouges"
+      ],
+      "allergens": [
+        "Gluten",
+        "Lait",
+        "Œuf"
+      ]
+    },
+    {
+      "id": 12,
+      "category": "boissons",
+      "name": "Limonade Maison",
+      "description": "Citrons pressés, menthe fraîche, sucre de canne.",
+      "price": 4500,
+      "image_url": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&fit=crop&w=900&q=80",
+      "rating": 4.8,
+      "prep_time": 5,
+      "emoji": "🍋",
+      "is_popular": true,
+      "ingredients": [
+        "Citrons pressés",
+        "Menthe fraîche",
+        "Sucre de canne"
+      ],
+      "removable": [
+        "Menthe fraîche"
+      ],
+      "allergens": []
+    },
+    {
+      "id": 13,
+      "category": "boissons",
+      "name": "Cola Glacé",
+      "description": "Canette 33 cl, servie bien fraîche avec des glaçons.",
+      "price": 3000,
+      "image_url": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=900&q=80",
+      "rating": 4.5,
+      "prep_time": 5,
+      "emoji": "🥤",
+      "is_popular": false,
+      "ingredients": [
+        "Cola 33 cl",
+        "Glaçons"
+      ],
+      "removable": [
+        "Glaçons"
+      ],
+      "allergens": []
+    },
+    {
+      "id": 14,
+      "category": "boissons",
+      "name": "Thé Glacé Pêche",
+      "description": "Infusion maison, pêche jaune, zeste de citron.",
+      "price": 5000,
+      "image_url": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=900&q=80",
+      "rating": 4.6,
+      "prep_time": 5,
+      "emoji": "🍑",
+      "is_popular": false,
+      "ingredients": [
+        "Thé noir infusé",
+        "Pêche jaune",
+        "Citron"
+      ],
+      "removable": [],
+      "allergens": []
+    },
+    {
+      "id": 15,
+      "category": "boissons",
+      "name": "Eau Pétillante",
+      "description": "Bouteille de 50 cl, bien fraîche.",
+      "price": 2000,
+      "image_url": "https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=900&q=80",
+      "rating": 4.4,
+      "prep_time": 5,
+      "emoji": "💧",
+      "is_popular": false,
+      "ingredients": [
+        "Eau gazeuse 50 cl"
+      ],
+      "removable": [],
+      "allergens": []
+    }
+  ],
+  "promos": [
+    {
+      "code": "BIENVENUE10",
+      "type": "percent",
+      "value": 10,
+      "label": "-10 % sur ta commande"
+    },
+    {
+      "code": "GOURMAND",
+      "type": "fixed",
+      "value": 5000,
+      "label": "5 DT offerts"
+    },
+    {
+      "code": "LIVRAISON",
+      "type": "shipping",
+      "value": null,
+      "label": "livraison offerte"
+    }
+  ]
+}

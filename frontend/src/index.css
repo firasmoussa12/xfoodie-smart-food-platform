@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", "DM Sans", system-ui, sans-serif;
+
+  --color-brand: #ff4b2b;
+  --color-brand-dark: #e03a1c;
+  --color-ink: #14110f;
+  --color-cream: #fbf7f2;
+  --color-sand: #f1e9df;
+  --color-surface: #ffffff;
+  --color-inverse: #14110f;
+  --color-line: #000000;
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-marquee: marquee 32s linear infinite;
+  --animate-rise: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-pop: pop 0.35s cubic-bezier(0.3, 1.6, 0.5, 1);
+  --animate-wobble: wobble 3s ease-in-out infinite;
+  --animate-shimmer: shimmer 1.4s linear infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+  }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  @keyframes pop {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.35); }
+    100% { transform: scale(1); }
+  }
+  @keyframes wobble {
+    0%, 100% { transform: rotate(-6deg); }
+    50% { transform: rotate(6deg); }
+  }
+  @keyframes shimmer {
+    from { background-position: 200% 0; }
+    to { background-position: -200% 0; }
+  }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+/* Mode sombre : on ne change que les variables, tout le site suit. */
+:root.dark {
+  color-scheme: dark;
+  --color-cream: #14110f;
+  --color-ink: #f5eee6;
+  --color-sand: #27201a;
+  --color-surface: #1d1814;
+  --color-inverse: #2a231d;
+  --color-line: #ffffff;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.03em;
+}
+
+::selection { background: var(--color-brand); color: #fff; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+/* Chargement des images : un dégradé qui brille tant que la photo n'est pas là. */
+.skeleton {
+  background-image: linear-gradient(
+    100deg,
+    var(--color-sand) 35%,
+    color-mix(in oklab, var(--color-sand) 55%, var(--color-surface)) 50%,
+    var(--color-sand) 65%
+  );
+  background-size: 200% 100%;
+}
+
+/* Focus clavier visible partout (les champs gardent leur propre anneau). */
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 3px;
+  }
+}

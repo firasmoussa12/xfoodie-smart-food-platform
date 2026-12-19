@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="XFoodie — des plats frais, préparés à la commande et livrés chauds." />
+    <meta name="theme-color" content="#ff4b2b" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- Aperçu quand on partage le lien (WhatsApp, Facebook, iMessage…) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="XFoodie" />
+    <meta property="og:title" content="XFoodie — le goût du fast, la qualité du frais" />
+    <meta property="og:description" content="Burgers, pizzas, bowls, pâtes et desserts préparés à la commande et livrés chauds." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Applique le thème avant l'affichage pour éviter le flash blanc -->
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('xfoodie-theme')
+          var dark = t ? t === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
+          if (dark) document.documentElement.classList.add('dark')
+        } catch (e) {}
+      })()
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <title>XFoodie</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

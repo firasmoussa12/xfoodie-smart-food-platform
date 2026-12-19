@@ -1,0 +1,166 @@
+text,allergens,source,rationale
+avoine,Gluten,UE 1169/2011 Annexe II,L'avoine figure dans la liste des céréales contenant du gluten (OFF ne la marque pas)
+flocons d'avoine,Gluten,UE 1169/2011 Annexe II,Avoine = céréale listée
+son d'avoine,Gluten,UE 1169/2011 Annexe II,Avoine = céréale listée
+farine d'avoine,Gluten,UE 1169/2011 Annexe II,Avoine = céréale listée
+lait d'avoine,Gluten,UE 1169/2011 Annexe II,Boisson à base d'avoine (sans lait de vache)
+oats,Gluten,UE 1169/2011 Annexe II,Oats = listed cereal
+châtaigne,,UE 1169/2011 Annexe II,La châtaigne n'est pas dans la liste des fruits à coque de l'Annexe II
+marron,,UE 1169/2011 Annexe II,Châtaigne : hors liste Annexe II
+crème de marron,,UE 1169/2011 Annexe II,Châtaigne + sucre
+pignons,,UE 1169/2011 Annexe II,Le pignon de pin n'est pas un fruit à coque de l'Annexe II
+noix de coco,,UE 1169/2011 Annexe II,La noix de coco n'est pas un fruit à coque de l'Annexe II
+lait de coco,,UE 1169/2011 Annexe II,Coco : hors liste ; pas de lait animal
+vin blanc,Sulfites,UE 1169/2011 Annexe II,Le vin contient des sulfites (mention « contient des sulfites » obligatoire)
+vin rouge,Sulfites,UE 1169/2011 Annexe II,Idem vin blanc
+vin,Sulfites,UE 1169/2011 Annexe II,Idem vin blanc
+vin de cuisine,Sulfites,UE 1169/2011 Annexe II,Idem vin blanc
+champagne,Sulfites,UE 1169/2011 Annexe II,Vin effervescent
+porto,Sulfites,UE 1169/2011 Annexe II,Vin muté
+marsala,Sulfites,UE 1169/2011 Annexe II,Vin muté
+vinaigre de vin,Sulfites,FSA allergen guidance,Vinaigre de vin : sulfites issus du vin
+vinaigre balsamique,Sulfites,FSA allergen guidance,Moût de raisin et vinaigre de vin
+abricots secs,Sulfites,FSA allergen guidance,Fruits secs souvent traités au dioxyde de soufre (E220)
+raisins secs,Sulfites,FSA allergen guidance,Fruits secs souvent sulfités
+bière,Gluten,UE 1169/2011 Annexe II,Brassée à partir d'orge maltée
+mayonnaise,Œuf|Moutarde,Recette de référence,Jaune d'œuf + moutarde + huile
+mayo,Œuf|Moutarde,Recette de référence,Abréviation de mayonnaise
+aïoli,Œuf,Recette de référence,Ail + jaune d'œuf + huile
+sauce tartare,Œuf|Moutarde,Recette de référence,Base mayonnaise
+sauce béarnaise,Œuf|Lait|Sulfites,Recette de référence,Jaunes d'œuf + beurre + réduction au vinaigre de vin
+sauce hollandaise,Œuf|Lait,Recette de référence,Jaunes d'œuf + beurre
+béchamel,Gluten|Lait,Recette de référence,Farine de blé + beurre + lait
+sauce béchamel,Gluten|Lait,Recette de référence,Farine de blé + beurre + lait
+sauce au fromage,Lait,Recette de référence,Fromage
+sauce cheddar,Lait,Recette de référence,Cheddar
+crème fraîche,Lait,Recette de référence,Produit laitier
+chantilly,Lait,Recette de référence,Crème fouettée
+crème pâtissière,Lait|Œuf|Gluten,Recette de référence,Lait + jaunes d'œuf + farine
+crème anglaise,Lait|Œuf,Recette de référence,Lait + jaunes d'œuf
+crème glacée,Lait|Œuf,Recette de référence,Crème glacée aux œufs
+pesto,Lait|Fruits à coque,Recette de référence,Parmesan ; pesto du commerce souvent aux noix de cajou
+sauce pesto,Lait|Fruits à coque,Recette de référence,Idem pesto
+tagliatelle,Gluten|Œuf,Recette de référence,Pâtes aux œufs
+lasagnes,Gluten|Œuf,Recette de référence,Pâtes aux œufs
+spaghetti,Gluten,Recette de référence,Semoule de blé dur
+penne,Gluten,Recette de référence,Semoule de blé dur
+pâte à pizza,Gluten,Recette de référence,Farine de blé
+pâte feuilletée,Gluten|Lait,Recette de référence,Farine + beurre
+pâte brisée,Gluten|Lait,Recette de référence,Farine + beurre
+pâte sablée,Gluten|Lait|Œuf,Recette de référence,Farine + beurre + œuf
+pâte à crêpes,Gluten|Lait|Œuf,Recette de référence,Farine + lait + œufs
+crêpes,Gluten|Lait|Œuf,Recette de référence,Farine + lait + œufs
+gaufre,Gluten|Lait|Œuf,Recette de référence,Farine + lait + œufs
+pâte à beignets,Gluten|Lait|Œuf,Recette de référence,Farine + lait + œufs
+brioche,Gluten|Lait|Œuf,Recette de référence,Farine + beurre + œufs
+pain burger,Gluten,Recette de référence,Farine de blé
+pain de mie,Gluten|Lait,Recette de référence,Farine de blé ; lait fréquent
+baguette,Gluten,Recette de référence,Farine de blé
+pain,Gluten,Recette de référence,Farine de blé
+pain pita,Gluten,Recette de référence,Farine de blé
+tortilla de blé,Gluten,Recette de référence,Farine de blé
+chapelure,Gluten,Recette de référence,Pain sec
+panure,Gluten|Œuf,Recette de référence,Chapelure + œuf
+croûtons,Gluten,Recette de référence,Pain
+semoule,Gluten,Recette de référence,Blé dur
+couscous,Gluten,Recette de référence,Semoule de blé dur
+boulgour,Gluten,Recette de référence,Blé concassé
+biscuit,Gluten|Lait|Œuf,Recette de référence,Farine + beurre + œufs
+cookies,Gluten|Lait|Œuf,Recette de référence,Farine + beurre + œufs
+génoise,Gluten|Œuf,Recette de référence,Farine + œufs
+meringue,Œuf,Recette de référence,Blancs d'œuf + sucre
+macaron,Œuf|Fruits à coque,Recette de référence,Poudre d'amande + blancs d'œuf
+frangipane,Fruits à coque|Œuf|Lait|Gluten,Recette de référence,Poudre d'amande + œufs + beurre
+praliné,Fruits à coque,Recette de référence,Noisettes/amandes caramélisées
+nutella,Fruits à coque|Lait|Soja,Recette de référence,Noisettes + lait écrémé + lécithine de soja
+pâte à tartiner,Fruits à coque|Lait|Soja,Recette de référence,Noisettes + lait + lécithine de soja
+chocolat au lait,Lait|Soja,Recette de référence,Lait en poudre + lécithine de soja
+chocolat blanc,Lait|Soja,Recette de référence,Lait en poudre + lécithine de soja
+sauce soja,Soja|Gluten,Recette de référence,Soja + blé fermentés
+sauce teriyaki,Soja|Gluten|Sulfites,Recette de référence,Sauce soja + mirin/saké
+miso,Soja,Recette de référence,Pâte de soja fermentée
+tofu,Soja,Recette de référence,Caillé de soja
+sauce hoisin,Soja|Gluten|Sésame,Recette de référence,Pâte de soja + blé + sésame
+sauce nuoc-mâm,Poisson,Recette de référence,Saumure d'anchois
+nuoc-mâm,Poisson,Recette de référence,Saumure d'anchois
+sauce worcestershire,Poisson|Sulfites,Recette de référence,Anchois + vinaigre
+sauce césar,Œuf|Poisson|Lait|Moutarde,Recette de référence,Jaune d'œuf + anchois + parmesan + moutarde
+dashi,Poisson,Recette de référence,Bouillon de bonite séchée
+surimi,Poisson|Œuf|Gluten,Recette de référence,Chair de poisson + blanc d'œuf + amidon de blé
+sauce d'huître,Mollusques|Soja|Gluten,Recette de référence,Extrait d'huître + sauce soja
+pâte de crevette,Crustacés,Recette de référence,Crevettes fermentées
+bisque,Crustacés|Lait|Céleri|Sulfites,Recette de référence,Carcasses de crustacés + crème + céleri + vin
+fruits de mer,Crustacés|Mollusques,Recette de référence,Crustacés et mollusques
+tahini,Sésame,Recette de référence,Purée de sésame
+houmous,Sésame,Recette de référence,Pois chiches + tahini
+huile de sésame,Sésame,Recette de référence,Sésame
+graines de sésame,Sésame,Recette de référence,Sésame
+gomasio,Sésame,Recette de référence,Sésame + sel
+satay,Arachides|Soja,Recette de référence,Beurre de cacahuète + sauce soja
+sauce satay,Arachides|Soja,Recette de référence,Beurre de cacahuète + sauce soja
+beurre de cacahuète,Arachides,Recette de référence,Arachides
+vinaigrette moutarde,Moutarde|Sulfites,Recette de référence,Moutarde + vinaigre de vin
+sauce barbecue,Moutarde|Céleri,Recette de référence,Recettes courantes à base de moutarde et d'épices
+ketchup,,Recette de référence,Tomate + vinaigre d'alcool + sucre
+bouillon de légumes,Céleri,Recette de référence,Céleri présent dans la plupart des bouillons
+bouillon de volaille,Céleri,Recette de référence,Céleri présent dans la plupart des bouillons
+fond de veau,Céleri|Gluten,Recette de référence,Légumes dont céleri + farine
+sel de céleri,Céleri,Recette de référence,Céleri
+tzatziki,Lait,Recette de référence,Yaourt grec
+raïta,Lait,Recette de référence,Yaourt
+ghee,Lait,Recette de référence,Beurre clarifié
+mascarpone,Lait,Recette de référence,Fromage
+ricotta,Lait,Recette de référence,Fromage
+feta,Lait,Recette de référence,Fromage
+burrata,Lait,Recette de référence,Fromage
+poulet pané,Gluten|Œuf,Recette de référence,Panure farine + œuf
+nuggets,Gluten|Œuf,Recette de référence,Panure farine + œuf
+tempura,Gluten|Œuf,Recette de référence,Pâte farine + œuf
+falafel,,Recette de référence,Pois chiches + herbes + épices
+farine de lupin,Lupin,UE 1169/2011 Annexe II,Lupin
+graines de lupin,Lupin,UE 1169/2011 Annexe II,Lupin
+encornets,Mollusques,UE 1169/2011 Annexe II,Mollusque céphalopode
+poulpe,Mollusques,UE 1169/2011 Annexe II,Mollusque céphalopode
+moules,Mollusques,UE 1169/2011 Annexe II,Mollusque bivalve
+saint-jacques,Mollusques,UE 1169/2011 Annexe II,Mollusque bivalve
+gambas,Crustacés,UE 1169/2011 Annexe II,Crustacé
+langoustines,Crustacés,UE 1169/2011 Annexe II,Crustacé
+eau,,Recette de référence,Aucun allergène
+miel,,Recette de référence,Aucun allergène majeur
+sel,,Recette de référence,Aucun allergène
+huile d'olive,,Recette de référence,Aucun allergène majeur
+riz,,Recette de référence,Céréale sans gluten
+pâtes,Gluten,Recette de référence,Pâtes sèches : semoule de blé dur
+pâtes sèches,Gluten,Recette de référence,Semoule de blé dur
+pâtes aux œufs,Gluten|Œuf,Recette de référence,Semoule de blé + œufs
+pasta,Gluten,Recette de référence,Durum wheat semolina
+egg pasta,Gluten|Œuf,Recette de référence,Wheat + eggs
+nouilles,Gluten,Recette de référence,Farine de blé
+nouilles aux œufs,Gluten|Œuf,Recette de référence,Farine de blé + œufs
+nouilles de riz,,Recette de référence,Farine de riz
+ravioli,Gluten|Œuf|Lait,Recette de référence,Pâte aux œufs + farce au fromage
+gnocchi,Gluten|Œuf,Recette de référence,Pomme de terre + farine + œuf
+pâte,Gluten,Recette de référence,Pâte à base de farine de blé
+pâte levée,Gluten,Recette de référence,Farine de blé + levure
+pâte à pain,Gluten,Recette de référence,Farine de blé
+pâte à donuts,Gluten|Lait|Œuf,Recette de référence,Farine + lait + œufs + beurre
+pâte à choux,Gluten|Lait|Œuf,Recette de référence,Farine + beurre + œufs
+beignets,Gluten|Lait|Œuf,Recette de référence,Pâte levée enrichie
+donut,Gluten|Lait|Œuf,Recette de référence,Pâte levée enrichie
+muffin,Gluten|Lait|Œuf,Recette de référence,Farine + lait + œufs
+cake,Gluten|Lait|Œuf,Recette de référence,Farine + beurre + œufs
+gâteau,Gluten|Lait|Œuf,Recette de référence,Farine + beurre + œufs
+brownie,Gluten|Lait|Œuf,Recette de référence,Farine + beurre + œufs + chocolat
+waffle,Gluten|Lait|Œuf,Recette de référence,Flour + milk + eggs
+pancake,Gluten|Lait|Œuf,Recette de référence,Flour + milk + eggs
+blinis,Gluten|Lait|Œuf,Recette de référence,Farine + lait + œufs
+pain perdu,Gluten|Lait|Œuf,Recette de référence,Pain + lait + œufs
+quiche,Gluten|Lait|Œuf,Recette de référence,Pâte brisée + appareil œufs-crème
+omelette,Œuf,Recette de référence,Œufs battus
+œufs brouillés,Œuf|Lait,Recette de référence,Œufs + beurre/crème
+fromage râpé,Lait,Recette de référence,Fromage
+sauce blanche,Lait,Recette de référence,Yaourt ou crème
+sauce crème,Lait,Recette de référence,Crème
+sauce burger,Œuf|Moutarde,Recette de référence,Base mayonnaise + moutarde
+sauce cocktail,Œuf|Moutarde,Recette de référence,Mayonnaise + ketchup
+sauce aux arachides,Arachides,Recette de référence,Arachides
